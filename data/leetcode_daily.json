@@ -1,15 +1,13 @@
 {
-  "date": "2026-11-28",
-  "difficulty": "Medium",
-  "fetched_at": "2026-11-28T21:42:20.129870+00:00",
-  "id": "3947",
-  "slug": "maximum-number-of-items-from-sale-ii",
+  "date": "2026-11-29",
+  "difficulty": "Hard",
+  "fetched_at": "2026-11-29T03:00:23.499227+00:00",
+  "id": "2076",
+  "slug": "process-restricted-friend-requests",
   "tags": [
-    "Array",
-    "Greedy",
-    "Sorting",
-    "Heap (Priority Queue)"
+    "Union-Find",
+    "Graph Theory"
   ],
-  "title": "Maximum Number of Items From Sale II",
-  "url": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/"
+  "title": "Process Restricted Friend Requests",
+  "url": "https://leetcode.com/problems/process-restricted-friend-requests/"
 }
