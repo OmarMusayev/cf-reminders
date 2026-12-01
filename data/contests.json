@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T15:15:40.215599+00:00",
+  "fetched_at": "2026-12-01T06:44:54.855763+00:00",
   "upcoming": [
     {
       "durationSeconds": 7200,
@@ -7,7 +7,7 @@
       "id": 2293,
       "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -1207220,
+      "relativeTimeSeconds": -1151453,
       "startTimeSeconds": 1797258900,
       "type": "ICPC"
     },
@@ -17,7 +17,7 @@
       "id": 2282,
       "name": "Kotlin Heroes: Episode 15",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -688820,
+      "relativeTimeSeconds": -633053,
       "startTimeSeconds": 1796740500,
       "type": "ICPC"
     },
@@ -27,9 +27,19 @@
       "id": 2291,
       "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -675920,
+      "relativeTimeSeconds": -620153,
       "startTimeSeconds": 1796727600,
       "type": "IOI"
+    },
+    {
+      "durationSeconds": 7200,
+      "frozen": false,
+      "id": 2294,
+      "name": "Codeforces Round 1139 (Div. 2)",
+      "phase": "BEFORE",
+      "relativeTimeSeconds": -373853,
+      "startTimeSeconds": 1796481300,
+      "type": "CF"
     },
     {
       "durationSeconds": 604800,
@@ -37,7 +47,7 @@
       "id": 2286,
       "name": "Kotlin Heroes: Practice 15",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -83720,
+      "relativeTimeSeconds": -27953,
       "startTimeSeconds": 1796135400,
       "type": "ICPC"
     }
