@@ -1,19 +1,18 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "difficulty": "Medium",
-  "fetched_at": "2026-12-01T06:44:54.855763+00:00",
-  "id": "1201",
-  "slug": "ugly-number-iii",
+  "fetched_at": "2026-12-02T05:42:24.253932+00:00",
+  "id": "1202",
+  "slug": "smallest-string-with-swaps",
   "tags": [
-    "Math",
-    "Binary Search",
-    "Combinatorics",
-    "Number Theory",
-    "Least Common Multiple",
-    "Euclidean Algorithm",
-    "Greatest Common Divisor",
-    "Inclusion-Exclusion Principle"
+    "Array",
+    "Hash Table",
+    "String",
+    "Depth-First Search",
+    "Breadth-First Search",
+    "Union-Find",
+    "Sorting"
   ],
-  "title": "Ugly Number III",
-  "url": "https://leetcode.com/problems/ugly-number-iii/"
+  "title": "Smallest String With Swaps",
+  "url": "https://leetcode.com/problems/smallest-string-with-swaps/"
 }
