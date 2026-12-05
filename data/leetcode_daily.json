@@ -1,13 +1,14 @@
 {
-  "date": "2026-12-04",
-  "difficulty": "Easy",
-  "fetched_at": "2026-12-04T16:55:49.342308+00:00",
-  "id": "3884",
-  "slug": "first-matching-character-from-both-ends",
+  "date": "2026-12-05",
+  "difficulty": "Medium",
+  "fetched_at": "2026-12-05T00:53:21.448277+00:00",
+  "id": "3561",
+  "slug": "resulting-string-after-adjacent-removals",
   "tags": [
-    "Two Pointers",
-    "String"
+    "String",
+    "Stack",
+    "Simulation"
   ],
-  "title": "First Matching Character From Both Ends",
-  "url": "https://leetcode.com/problems/first-matching-character-from-both-ends/"
+  "title": "Resulting String After Adjacent Removals",
+  "url": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/"
 }
