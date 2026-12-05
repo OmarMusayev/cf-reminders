@@ -1,6 +1,494 @@
 {
-  "fetched_at": "2026-12-05T00:53:21.448277+00:00",
+  "fetched_at": "2026-12-05T10:36:24.851544+00:00",
   "problems": [
+    {
+      "contestId": 2285,
+      "index": "F",
+      "name": "Mooclear Reactor 3",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "E",
+      "name": "Arithmetic Subarray",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "greedy",
+        "implementation",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "D",
+      "name": "Reverse Partition",
+      "rating": 1800,
+      "tags": [
+        "binary search",
+        "combinatorics",
+        "data structures",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "C",
+      "name": "Max Substitution",
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "math",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "B",
+      "name": "Diverse String",
+      "rating": 1100,
+      "tags": [
+        "combinatorics",
+        "math",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2285,
+      "index": "A",
+      "name": "Composite Permutation",
+      "rating": 800,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2284,
+      "index": "F",
+      "name": "Fun Times",
+      "rating": 2700,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "dp",
+        "math",
+        "matrices"
+      ]
+    },
+    {
+      "contestId": 2284,
+      "index": "E",
+      "name": "My Mind Is Going",
+      "rating": 2700,
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "graphs",
+        "interactive"
+      ]
+    },
+    {
+      "contestId": 2284,
+      "index": "D",
+      "name": "The Theorem of Two Cans",
+      "rating": 2000,
+      "tags": [
+        "communication",
+        "constructive algorithms",
+        "dfs and similar",
+        "graphs",
+        "interactive",
+        "math",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2284,
+      "index": "C2",
+      "name": "Disgusting + GCD (Checker Version)",
+      "rating": 1700,
+      "tags": [
+        "brute force",
+        "dp",
+        "graphs",
+        "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2284,
+      "index": "C1",
+      "name": "Disgusting + GCD (Constructive Version)",
+      "rating": 1300,
+      "tags": [
+        "constructive algorithms",
+        "dp",
+        "graphs",
+        "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2284,
+      "index": "B",
+      "name": "Introduction to the Niche Internet",
+      "rating": 1100,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2284,
+      "index": "A2",
+      "name": "15K4JR3B (Hard Version)",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2284,
+      "index": "A1",
+      "name": "15K4JR3B (Easy Version)",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2283,
+      "index": "G",
+      "name": "Order Statistics on the Graph",
+      "rating": 2700,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2283,
+      "index": "F",
+      "name": "Minimize the Graph",
+      "rating": 2300,
+      "tags": [
+        "brute force",
+        "data structures",
+        "graphs",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2283,
+      "index": "E",
+      "name": "Partition of a Binary String",
+      "rating": 1900,
+      "tags": [
+        "combinatorics",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2283,
+      "index": "D",
+      "name": "Black, Gray and White",
+      "rating": 1500,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "dfs and similar",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2283,
+      "index": "C",
+      "name": "Big XOR",
+      "rating": 1300,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms"
+      ]
+    },
+    {
+      "contestId": 2283,
+      "index": "B",
+      "name": "Rhythmic String",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2283,
+      "index": "A",
+      "name": "Numbers on the Board",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "math",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2280,
+      "index": "B",
+      "name": "Secret String Patterns",
+      "rating": 1000,
+      "tags": [
+        "interactive"
+      ]
+    },
+    {
+      "contestId": 2280,
+      "index": "A",
+      "name": "Are They the Same?",
+      "rating": 1000,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2279,
+      "index": "F",
+      "name": "The Stones of Nim",
+      "rating": 3400,
+      "tags": [
+        "bitmasks",
+        "graphs",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2279,
+      "index": "E",
+      "name": "Save Me!",
+      "rating": 2800,
+      "tags": [
+        "brute force",
+        "dfs and similar",
+        "matrices",
+        "meet-in-the-middle"
+      ]
+    },
+    {
+      "contestId": 2279,
+      "index": "D",
+      "name": "Meta Graph",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "dp",
+        "graphs",
+        "shortest paths"
+      ]
+    },
+    {
+      "contestId": 2279,
+      "index": "C",
+      "name": "Anti-Productive",
+      "rating": 1800,
+      "tags": [
+        "brute force",
+        "greedy",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2279,
+      "index": "B",
+      "name": "Balanced Subsets",
+      "rating": 1700,
+      "tags": [
+        "bitmasks",
+        "combinatorics",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2279,
+      "index": "A",
+      "name": "Reverse and Double",
+      "rating": 1400,
+      "tags": [
+        "binary search",
+        "brute force",
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2278,
+      "index": "G",
+      "name": "0s and 1s",
+      "rating": 2200,
+      "tags": [
+        "bitmasks",
+        "dfs and similar",
+        "dp",
+        "hashing",
+        "number theory",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2278,
+      "index": "F",
+      "name": "Modulo and Counting",
+      "rating": 1900,
+      "tags": [
+        "dp",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2278,
+      "index": "E",
+      "name": "Swap and Negate",
+      "rating": 1400,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2278,
+      "index": "D",
+      "name": "Lock and Unlock",
+      "rating": 1200,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2278,
+      "index": "C",
+      "name": "Math and Physics",
+      "rating": 1000,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2278,
+      "index": "B",
+      "name": "Stakes and Shapes",
+      "rating": 800,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2278,
+      "index": "A",
+      "name": "Fraction and Six",
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "sortings",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2277,
+      "index": "F",
+      "name": "Token Re-Moving",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "dsu",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2277,
+      "index": "E",
+      "name": "Tree Guessing",
+      "rating": 2400,
+      "tags": [
+        "constructive algorithms",
+        "interactive",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2277,
+      "index": "D2",
+      "name": "Number Operating (Hard Version)",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "divide and conquer",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2277,
+      "index": "D1",
+      "name": "Number Operating (Easy Version)",
+      "rating": 1700,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "brute force",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2277,
+      "index": "C",
+      "name": "Edge Addeleting",
+      "rating": 1300,
+      "tags": [
+        "dfs and similar",
+        "greedy",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2277,
+      "index": "B",
+      "name": "Sequence Decreasing",
+      "rating": 900,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2277,
+      "index": "A",
+      "name": "Subset Selecting",
+      "rating": 800,
+      "tags": [
+        "greedy"
+      ]
+    },
     {
       "contestId": 2276,
       "index": "G",
@@ -259,6 +747,85 @@
         "binary search",
         "constructive algorithms",
         "dp",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2272,
+      "index": "G",
+      "name": "Ranges",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "divide and conquer",
+        "dsu"
+      ]
+    },
+    {
+      "contestId": 2272,
+      "index": "F",
+      "name": "Tree Reduction Game",
+      "rating": 2300,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "games",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2272,
+      "index": "E",
+      "name": "Memory Cell Interception",
+      "rating": 2100,
+      "tags": [
+        "binary search",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2272,
+      "index": "D",
+      "name": "Connecting the Conflicts",
+      "rating": 1700,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "dfs and similar",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2272,
+      "index": "C",
+      "name": "Yet Another Black Cell Problem",
+      "rating": 1300,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2272,
+      "index": "B",
+      "name": "Frogs Jump",
+      "rating": 1000,
+      "tags": [
+        "constructive algorithms",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2272,
+      "index": "A",
+      "name": "Maximize One MEX",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
         "greedy"
       ]
     },
