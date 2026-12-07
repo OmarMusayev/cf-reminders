@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T21:48:06.052124+00:00",
+  "fetched_at": "2026-12-07T03:23:28.804908+00:00",
   "upcoming": [
     {
       "durationSeconds": 7200,
@@ -7,7 +7,7 @@
       "id": 2293,
       "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -665247,
+      "relativeTimeSeconds": -645117,
       "startTimeSeconds": 1797258900,
       "type": "ICPC"
     },
@@ -17,7 +17,7 @@
       "id": 2296,
       "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -555447,
+      "relativeTimeSeconds": -535317,
       "startTimeSeconds": 1797149100,
       "type": "ICPC"
     },
@@ -27,7 +27,7 @@
       "id": 2295,
       "name": "Codeforces Round (Div. 3)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -406047,
+      "relativeTimeSeconds": -385917,
       "startTimeSeconds": 1796999700,
       "type": "ICPC"
     },
@@ -37,7 +37,7 @@
       "id": 2282,
       "name": "Kotlin Heroes: Episode 15",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -146847,
+      "relativeTimeSeconds": -126718,
       "startTimeSeconds": 1796740500,
       "type": "ICPC"
     },
@@ -47,7 +47,7 @@
       "id": 2291,
       "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -133948,
+      "relativeTimeSeconds": -113818,
       "startTimeSeconds": 1796727600,
       "type": "IOI"
     }
