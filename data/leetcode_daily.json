@@ -1,13 +1,15 @@
 {
-  "date": "2026-12-08",
-  "difficulty": "Medium",
-  "fetched_at": "2026-12-08T18:09:35.779278+00:00",
-  "id": "2256",
-  "slug": "minimum-average-difference",
+  "date": "2026-12-09",
+  "difficulty": "Hard",
+  "fetched_at": "2026-12-09T03:40:26.364970+00:00",
+  "id": "2301",
+  "slug": "match-substring-after-replacement",
   "tags": [
     "Array",
-    "Prefix Sum"
+    "Hash Table",
+    "String",
+    "String Matching"
   ],
-  "title": "Minimum Average Difference",
-  "url": "https://leetcode.com/problems/minimum-average-difference/"
+  "title": "Match Substring After Replacement",
+  "url": "https://leetcode.com/problems/match-substring-after-replacement/"
 }
