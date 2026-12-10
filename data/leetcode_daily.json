@@ -1,15 +1,14 @@
 {
-  "date": "2026-12-09",
-  "difficulty": "Hard",
-  "fetched_at": "2026-12-09T17:51:15.702685+00:00",
-  "id": "2301",
-  "slug": "match-substring-after-replacement",
+  "date": "2026-12-10",
+  "difficulty": "Medium",
+  "fetched_at": "2026-12-10T07:33:34.443563+00:00",
+  "id": "2295",
+  "slug": "replace-elements-in-an-array",
   "tags": [
     "Array",
     "Hash Table",
-    "String",
-    "String Matching"
+    "Simulation"
   ],
-  "title": "Match Substring After Replacement",
-  "url": "https://leetcode.com/problems/match-substring-after-replacement/"
+  "title": "Replace Elements in an Array",
+  "url": "https://leetcode.com/problems/replace-elements-in-an-array/"
 }
