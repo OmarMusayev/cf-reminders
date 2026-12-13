@@ -1,15 +1,12 @@
 {
-  "date": "2026-12-12",
-  "difficulty": "Medium",
-  "fetched_at": "2026-12-12T09:27:09.383771+00:00",
-  "id": "3732",
-  "slug": "maximum-product-of-three-elements-after-one-replacement",
+  "date": "2026-12-13",
+  "difficulty": "Easy",
+  "fetched_at": "2026-12-13T01:58:11.684758+00:00",
+  "id": "1844",
+  "slug": "replace-all-digits-with-characters",
   "tags": [
-    "Array",
-    "Math",
-    "Greedy",
-    "Sorting"
+    "String"
   ],
-  "title": "Maximum Product of Three Elements After One Replacement",
-  "url": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/"
+  "title": "Replace All Digits with Characters",
+  "url": "https://leetcode.com/problems/replace-all-digits-with-characters/"
 }

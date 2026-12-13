@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T09:27:09.383771+00:00",
+  "fetched_at": "2026-12-13T01:58:11.684758+00:00",
   "upcoming": [
     {
       "durationSeconds": 7200,
@@ -7,7 +7,7 @@
       "id": 2297,
       "name": "Codeforces Round (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -277724,
+      "relativeTimeSeconds": -218250,
       "startTimeSeconds": 1797345300,
       "type": "CF"
     },
@@ -17,7 +17,7 @@
       "id": 2293,
       "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -191324,
+      "relativeTimeSeconds": -131851,
       "startTimeSeconds": 1797258900,
       "type": "ICPC"
     },
@@ -27,7 +27,7 @@
       "id": 2296,
       "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -81525,
+      "relativeTimeSeconds": -22051,
       "startTimeSeconds": 1797149100,
       "type": "ICPC"
     }
