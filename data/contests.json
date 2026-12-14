@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13T15:53:49.596605+00:00",
+  "fetched_at": "2026-12-14T06:22:08.129999+00:00",
   "upcoming": [
     {
       "durationSeconds": 8100,
@@ -7,7 +7,7 @@
       "id": 2298,
       "name": "Codeforces Round 1142 (Div. 3)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -772884,
+      "relativeTimeSeconds": -720785,
       "startTimeSeconds": 1797950100,
       "type": "ICPC"
     },
@@ -17,7 +17,7 @@
       "id": 2297,
       "name": "Codeforces Round 1141 (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -168084,
+      "relativeTimeSeconds": -115986,
       "startTimeSeconds": 1797345300,
       "type": "CF"
     },
@@ -27,7 +27,7 @@
       "id": 2293,
       "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -81684,
+      "relativeTimeSeconds": -29586,
       "startTimeSeconds": 1797258900,
       "type": "ICPC"
     }
