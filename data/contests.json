@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-18T12:32:56.812419+00:00",
+  "fetched_at": "2026-12-18T18:50:38.947470+00:00",
   "upcoming": [
     {
       "durationSeconds": 7200,
@@ -7,7 +7,7 @@
       "id": 2307,
       "name": "Codeforces Round (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -1735358,
+      "relativeTimeSeconds": -1712665,
       "startTimeSeconds": 1799332500,
       "type": "CF"
     },
@@ -17,7 +17,7 @@
       "id": 2306,
       "name": "Hello 2027",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -1562558,
+      "relativeTimeSeconds": -1539865,
       "startTimeSeconds": 1799159700,
       "type": "CF"
     },
@@ -27,7 +27,7 @@
       "id": 2301,
       "name": "Good Bye 2026",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -957758,
+      "relativeTimeSeconds": -935065,
       "startTimeSeconds": 1798554900,
       "type": "CF"
     },
@@ -37,7 +37,7 @@
       "id": 2300,
       "name": "Codeforces Round 1144 (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -698558,
+      "relativeTimeSeconds": -675865,
       "startTimeSeconds": 1798295700,
       "type": "CF"
     },
@@ -47,7 +47,7 @@
       "id": 2305,
       "name": "Codeforces Round 1143 (Div. 3)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -525758,
+      "relativeTimeSeconds": -503065,
       "startTimeSeconds": 1798122900,
       "type": "ICPC"
     },
@@ -57,7 +57,7 @@
       "id": 2302,
       "name": "Codeforces Round 1142 (Div. 1)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -352958,
+      "relativeTimeSeconds": -330265,
       "startTimeSeconds": 1797950100,
       "type": "CF"
     },
@@ -67,7 +67,7 @@
       "id": 2303,
       "name": "Codeforces Round 1142 (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -352958,
+      "relativeTimeSeconds": -330265,
       "startTimeSeconds": 1797950100,
       "type": "CF"
     },
@@ -77,7 +77,7 @@
       "id": 2304,
       "name": "Codeforces Round 1142 (Div. 3)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -352958,
+      "relativeTimeSeconds": -330265,
       "startTimeSeconds": 1797950100,
       "type": "CF"
     },
@@ -87,7 +87,7 @@
       "id": 2299,
       "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -160359,
+      "relativeTimeSeconds": -137666,
       "startTimeSeconds": 1797757500,
       "type": "ICPC"
     }
