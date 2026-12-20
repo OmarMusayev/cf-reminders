@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T19:58:29.852658+00:00",
+  "fetched_at": "2026-12-20T23:27:42.054714+00:00",
   "upcoming": [
     {
       "durationSeconds": 7200,
@@ -7,7 +7,7 @@
       "id": 2307,
       "name": "Codeforces Round (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -1535791,
+      "relativeTimeSeconds": -1523281,
       "startTimeSeconds": 1799332500,
       "type": "CF"
     },
@@ -17,7 +17,7 @@
       "id": 2306,
       "name": "Hello 2027",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -1362991,
+      "relativeTimeSeconds": -1350481,
       "startTimeSeconds": 1799159700,
       "type": "CF"
     },
@@ -27,7 +27,7 @@
       "id": 2301,
       "name": "Good Bye 2026",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -758191,
+      "relativeTimeSeconds": -745681,
       "startTimeSeconds": 1798554900,
       "type": "CF"
     },
@@ -37,7 +37,7 @@
       "id": 2300,
       "name": "Codeforces Round 1144 (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -498991,
+      "relativeTimeSeconds": -486481,
       "startTimeSeconds": 1798295700,
       "type": "CF"
     },
@@ -47,7 +47,7 @@
       "id": 2305,
       "name": "Codeforces Round 1143 (Div. 3)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -326191,
+      "relativeTimeSeconds": -313681,
       "startTimeSeconds": 1798122900,
       "type": "ICPC"
     },
@@ -57,7 +57,7 @@
       "id": 2302,
       "name": "Codeforces Round 1142 (Div. 1)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -153391,
+      "relativeTimeSeconds": -140881,
       "startTimeSeconds": 1797950100,
       "type": "CF"
     },
@@ -67,7 +67,7 @@
       "id": 2303,
       "name": "Codeforces Round 1142 (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -153392,
+      "relativeTimeSeconds": -140881,
       "startTimeSeconds": 1797950100,
       "type": "CF"
     },
@@ -77,7 +77,7 @@
       "id": 2304,
       "name": "Codeforces Round 1142 (Div. 3)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -153391,
+      "relativeTimeSeconds": -140881,
       "startTimeSeconds": 1797950100,
       "type": "CF"
     }
