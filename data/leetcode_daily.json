@@ -1,14 +1,13 @@
 {
-  "date": "2026-12-20",
-  "difficulty": "Medium",
-  "fetched_at": "2026-12-20T23:27:42.054714+00:00",
-  "id": "2104",
-  "slug": "sum-of-subarray-ranges",
+  "date": "2026-12-21",
+  "difficulty": "Hard",
+  "fetched_at": "2026-12-21T04:06:29.400719+00:00",
+  "id": "2060",
+  "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
   "tags": [
-    "Array",
-    "Stack",
-    "Monotonic Stack"
+    "String",
+    "Dynamic Programming"
   ],
-  "title": "Sum of Subarray Ranges",
-  "url": "https://leetcode.com/problems/sum-of-subarray-ranges/"
+  "title": "Check if an Original String Exists Given Two Encoded Strings",
+  "url": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/"
 }
