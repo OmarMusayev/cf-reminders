@@ -1,13 +1,15 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "difficulty": "Medium",
-  "fetched_at": "2026-12-24T22:47:18.002032+00:00",
-  "id": "319",
-  "slug": "bulb-switcher",
+  "fetched_at": "2026-12-25T04:06:27.405061+00:00",
+  "id": "672",
+  "slug": "bulb-switcher-ii",
   "tags": [
     "Math",
-    "Brainteaser"
+    "Bit Manipulation",
+    "Depth-First Search",
+    "Breadth-First Search"
   ],
-  "title": "Bulb Switcher",
-  "url": "https://leetcode.com/problems/bulb-switcher/"
+  "title": "Bulb Switcher II",
+  "url": "https://leetcode.com/problems/bulb-switcher-ii/"
 }
