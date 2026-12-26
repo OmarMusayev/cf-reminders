@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T04:06:06.137560+00:00",
+  "fetched_at": "2026-12-26T05:43:45.583361+00:00",
   "upcoming": [
     {
       "durationSeconds": 7200,
@@ -7,7 +7,7 @@
       "id": 2307,
       "name": "Codeforces Round (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -1074583,
+      "relativeTimeSeconds": -1068685,
       "startTimeSeconds": 1799332500,
       "type": "CF"
     },
@@ -17,7 +17,7 @@
       "id": 2306,
       "name": "Hello 2027",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -901783,
+      "relativeTimeSeconds": -895885,
       "startTimeSeconds": 1799159700,
       "type": "CF"
     },
@@ -27,7 +27,7 @@
       "id": 2301,
       "name": "Good Bye 2026",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -296983,
+      "relativeTimeSeconds": -291085,
       "startTimeSeconds": 1798554900,
       "type": "CF"
     },
@@ -37,7 +37,7 @@
       "id": 2300,
       "name": "Codeforces Round 1144 (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -37784,
+      "relativeTimeSeconds": -31885,
       "startTimeSeconds": 1798295700,
       "type": "CF"
     }
