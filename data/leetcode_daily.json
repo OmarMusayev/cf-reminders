@@ -1,15 +1,14 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "difficulty": "Easy",
-  "fetched_at": "2026-12-26T23:37:37.184954+00:00",
-  "id": "3842",
-  "slug": "toggle-light-bulbs",
+  "fetched_at": "2026-12-27T04:06:04.590863+00:00",
+  "id": "3894",
+  "slug": "traffic-signal-color",
   "tags": [
-    "Array",
-    "Hash Table",
-    "Sorting",
+    "Math",
+    "String",
     "Simulation"
   ],
-  "title": "Toggle Light Bulbs",
-  "url": "https://leetcode.com/problems/toggle-light-bulbs/"
+  "title": "Traffic Signal Color",
+  "url": "https://leetcode.com/problems/traffic-signal-color/"
 }
