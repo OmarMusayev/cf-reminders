@@ -1,6 +1,359 @@
 {
-  "fetched_at": "2026-12-28T06:09:26.340972+00:00",
+  "fetched_at": "2026-12-28T16:26:12.716403+00:00",
   "problems": [
+    {
+      "contestId": 2292,
+      "index": "H",
+      "name": "Missed Call",
+      "rating": 2200,
+      "tags": [
+        "dp",
+        "graphs",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "G",
+      "name": "Soft Memories",
+      "rating": 1900,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "F",
+      "name": "Pink-Black",
+      "rating": 1900,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dsu",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "E",
+      "name": "Blush",
+      "rating": 1600,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "D",
+      "name": "Unexpected Precipitation",
+      "rating": 1200,
+      "tags": [
+        "dp",
+        "games"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "C",
+      "name": "Finding Shapes in the Clouds",
+      "rating": 1000,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "B",
+      "name": "Grapefruit Juice",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2292,
+      "index": "A",
+      "name": "Picnic for Two",
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "H",
+      "name": "Extra Road",
+      "rating": 1700,
+      "tags": [
+        "binary search",
+        "dfs and similar",
+        "greedy",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "G2",
+      "name": "Lakeside Trail (Hard Version)",
+      "rating": 1900,
+      "tags": [
+        "binary search",
+        "dp",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "G1",
+      "name": "Lakeside Trail (Easy Version)",
+      "rating": 1700,
+      "tags": [
+        "binary search",
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "F",
+      "name": "Value Counters",
+      "rating": 1600,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "E",
+      "name": "Avalanche",
+      "rating": 1300,
+      "tags": [
+        "dp",
+        "games",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "D",
+      "name": "Letters Down",
+      "rating": 1100,
+      "tags": [
+        "data structures",
+        "dsu",
+        "greedy",
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "C",
+      "name": "Books on a Shelf",
+      "rating": 900,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "B",
+      "name": "Stubborn Pen",
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2290,
+      "index": "A",
+      "name": "Three Piles",
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "F",
+      "name": "Problem from Malinovka",
+      "rating": 2400,
+      "tags": [
+        "brute force",
+        "implementation",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "E",
+      "name": "The Problem from Silach",
+      "rating": 2000,
+      "tags": [
+        "brute force",
+        "data structures",
+        "dp",
+        "dsu",
+        "trees",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "D",
+      "name": "Problem from Yuzhnouralsk",
+      "rating": 1700,
+      "tags": [
+        "data structures",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "C",
+      "name": "Problem from Ust-Katav",
+      "rating": 1200,
+      "tags": [
+        "binary search",
+        "data structures"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "B",
+      "name": "Problem from Chebarkul",
+      "rating": 900,
+      "tags": [
+        "data structures",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2289,
+      "index": "A",
+      "name": "Problem from Dolgoderevenskoye",
+      "rating": 800,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2288,
+      "index": "C",
+      "name": "Reimu Hakurei and the Youkai",
+      "rating": 1200,
+      "tags": [
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2288,
+      "index": "A",
+      "name": "Youmu Konpaku and the Duel",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "E2",
+      "name": "Marisa Kirisame and the Game (Hard Version)",
+      "rating": 3500,
+      "tags": [
+        "dp",
+        "games"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "E1",
+      "name": "Marisa Kirisame and the Game (Easy Version)",
+      "rating": 3400,
+      "tags": [
+        "dp",
+        "games"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "D",
+      "name": "Patchouli Knowledge and the String",
+      "rating": 2700,
+      "tags": [
+        "binary search",
+        "brute force",
+        "fft",
+        "hashing",
+        "probabilities",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "C",
+      "name": "Cirno and the Math Problem",
+      "rating": 2300,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dp",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "B",
+      "name": "Satori Komeiji and the Metro",
+      "rating": 1700,
+      "tags": [
+        "binary search",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "A2",
+      "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
+      "rating": 1600,
+      "tags": [
+        "constructive algorithms",
+        "interactive"
+      ]
+    },
+    {
+      "contestId": 2287,
+      "index": "A1",
+      "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
+      "rating": 1000,
+      "tags": [
+        "dp",
+        "greedy"
+      ]
+    },
     {
       "contestId": 2285,
       "index": "F",
@@ -247,6 +600,108 @@
         "greedy",
         "math",
         "two pointers"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "J",
+      "name": "Shifting Points",
+      "rating": 3200,
+      "tags": [
+        "*special"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "I",
+      "name": "Devices on a Circle",
+      "rating": 2700,
+      "tags": [
+        "*special"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "H",
+      "name": "Minimum Initial String",
+      "rating": 2800,
+      "tags": [
+        "*special"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "G",
+      "name": "Exam Preparation",
+      "rating": 2300,
+      "tags": [
+        "*special",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "F",
+      "name": "Beacons",
+      "rating": 2000,
+      "tags": [
+        "*special",
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "E",
+      "name": "Semester",
+      "rating": 2100,
+      "tags": [
+        "*special",
+        "binary search",
+        "data structures",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "D",
+      "name": "Exchange Log",
+      "rating": 1800,
+      "tags": [
+        "*special",
+        "constructive algorithms"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "C",
+      "name": "White Regions",
+      "rating": 1700,
+      "tags": [
+        "*special",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "B",
+      "name": "Subscription Extensions",
+      "rating": 1300,
+      "tags": [
+        "*special",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2282,
+      "index": "A",
+      "name": "Nearest Exit",
+      "rating": 1100,
+      "tags": [
+        "*special",
+        "implementation"
       ]
     },
     {
