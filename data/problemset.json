@@ -1,6 +1,143 @@
 {
-  "fetched_at": "2026-12-28T16:26:12.716403+00:00",
+  "fetched_at": "2026-12-29T01:48:02.839444+00:00",
   "problems": [
+    {
+      "contestId": 2294,
+      "index": "F",
+      "name": "Homecoming",
+      "rating": 2600,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "implementation",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "E",
+      "name": "Magnetic",
+      "rating": 2200,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "dp",
+        "graphs",
+        "greedy",
+        "shortest paths",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "D",
+      "name": "Drama",
+      "rating": 1700,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "dfs and similar",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "C",
+      "name": "Double Split Experiment",
+      "rating": 1200,
+      "tags": [
+        "brute force",
+        "data structures",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "B",
+      "name": "Koshary II",
+      "rating": 800,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2294,
+      "index": "A",
+      "name": "Domino String",
+      "rating": 800,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2293,
+      "index": "F",
+      "name": "Minus 1 and Minus 2",
+      "rating": 2900,
+      "tags": [
+        "data structures"
+      ]
+    },
+    {
+      "contestId": 2293,
+      "index": "E",
+      "name": "Subsegment Inversion",
+      "rating": 2200,
+      "tags": [
+        "bitmasks",
+        "divide and conquer",
+        "hashing",
+        "meet-in-the-middle",
+        "probabilities",
+        "shortest paths",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2293,
+      "index": "D",
+      "name": "Weight of All Permutations",
+      "rating": 1600,
+      "tags": [
+        "combinatorics",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2293,
+      "index": "C",
+      "name": "Suitable Pairs",
+      "rating": 1200,
+      "tags": [
+        "binary search",
+        "data structures",
+        "implementation",
+        "math",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2293,
+      "index": "B",
+      "name": "Divisibility and XOR",
+      "rating": 1000,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2293,
+      "index": "A",
+      "name": "Sticky Key",
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "strings"
+      ]
+    },
     {
       "contestId": 2292,
       "index": "H",
