@@ -1,6 +1,792 @@
 {
-  "fetched_at": "2026-12-29T09:25:45.701671+00:00",
+  "fetched_at": "2026-12-29T17:55:38.559869+00:00",
   "problems": [
+    {
+      "contestId": 2305,
+      "index": "H",
+      "name": "Tool Rental",
+      "rating": 2200,
+      "tags": [
+        "bitmasks",
+        "combinatorics",
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2305,
+      "index": "G2",
+      "name": "Leaf Fall and a Bird (Hard Version)",
+      "rating": 1800,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2305,
+      "index": "G1",
+      "name": "Leaf Fall and a Bird (Easy Version)",
+      "rating": 1700,
+      "tags": [
+        "dfs and similar",
+        "dp",
+        "greedy",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2305,
+      "index": "F",
+      "name": "Tour Guides",
+      "rating": 1600,
+      "tags": [
+        "data structures",
+        "dp",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2305,
+      "index": "E",
+      "name": "No Trace",
+      "rating": 1400,
+      "tags": [
+        "combinatorics",
+        "data structures",
+        "greedy",
+        "hashing",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2305,
+      "index": "D",
+      "name": "Separate Lily Pads",
+      "rating": 1300,
+      "tags": [
+        "bitmasks",
+        "data structures",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2305,
+      "index": "C",
+      "name": "Who Clapped?",
+      "rating": 1000,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "implementation",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2305,
+      "index": "B",
+      "name": "Stable Wall",
+      "rating": 800,
+      "tags": [
+        "bitmasks",
+        "brute force",
+        "greedy",
+        "implementation",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2305,
+      "index": "A",
+      "name": "Quiet-Hour Alarm",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2304,
+      "index": "G1",
+      "name": "Second Derivative (Permutation, Small Constraints)",
+      "rating": 1900,
+      "tags": [
+        "brute force",
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2304,
+      "index": "C",
+      "name": "Minimum Difference",
+      "rating": 900,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2304,
+      "index": "A",
+      "name": "Tired Knights",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2303,
+      "index": "D1",
+      "name": "Monkey on Trees (Easy Version)",
+      "rating": 1400,
+      "tags": [
+        "data structures",
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2303,
+      "index": "C",
+      "name": "One-Step Shuffle",
+      "rating": 1300,
+      "tags": [
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2303,
+      "index": "A",
+      "name": "The Last Piece",
+      "rating": 800,
+      "tags": [
+        "greedy",
+        "math",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2302,
+      "index": "H",
+      "name": "Scales Game",
+      "rating": 3400,
+      "tags": [
+        "data structures",
+        "dp",
+        "games",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2302,
+      "index": "G",
+      "name": "Reversing Tree Edges",
+      "rating": 3300,
+      "tags": [
+        "dp",
+        "sortings",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2302,
+      "index": "F2",
+      "name": "Unique Bid Auction (Hard Version)",
+      "rating": 3200,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2302,
+      "index": "F1",
+      "name": "Unique Bid Auction (Easy Version)",
+      "rating": 2900,
+      "tags": [
+        "constructive algorithms",
+        "graph matchings"
+      ]
+    },
+    {
+      "contestId": 2302,
+      "index": "E",
+      "name": "Acyclic to Acyclic",
+      "rating": 2300,
+      "tags": [
+        "constructive algorithms",
+        "dsu",
+        "flows",
+        "graphs",
+        "shortest paths",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2302,
+      "index": "D2",
+      "name": "Second Derivative (Arbitrary Array)",
+      "rating": 2500,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "dp",
+        "geometry",
+        "math",
+        "sortings",
+        "ternary search"
+      ]
+    },
+    {
+      "contestId": 2302,
+      "index": "D1",
+      "name": "Second Derivative (Permutation)",
+      "rating": 2100,
+      "tags": [
+        "binary search",
+        "constructive algorithms",
+        "geometry",
+        "math",
+        "sortings",
+        "ternary search"
+      ]
+    },
+    {
+      "contestId": 2302,
+      "index": "C",
+      "name": "Respected Bosses",
+      "rating": 2100,
+      "tags": [
+        "constructive algorithms",
+        "dfs and similar",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2302,
+      "index": "B",
+      "name": "Monkey on Trees (Hard Version)",
+      "rating": 1700,
+      "tags": [
+        "dp",
+        "flows",
+        "graphs",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2302,
+      "index": "A",
+      "name": "Ooowl",
+      "rating": 1100,
+      "tags": [
+        "binary search",
+        "greedy",
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2300,
+      "index": "F",
+      "name": "Dead Explosion Permutation",
+      "rating": 2400,
+      "tags": [
+        "constructive algorithms",
+        "greedy",
+        "sortings",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2300,
+      "index": "E",
+      "name": "Pochita the Rock!",
+      "rating": 1900,
+      "tags": [
+        "data structures",
+        "interactive",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2300,
+      "index": "D",
+      "name": "As for Me, I Like Myself Very Much",
+      "rating": 1500,
+      "tags": [
+        "combinatorics",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2300,
+      "index": "C",
+      "name": "Between Neighbors",
+      "rating": 1400,
+      "tags": [
+        "binary search",
+        "data structures",
+        "divide and conquer",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2300,
+      "index": "B",
+      "name": "Fish Love Bottle",
+      "rating": 900,
+      "tags": [
+        "games",
+        "greedy",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2300,
+      "index": "A",
+      "name": "Blue Candies Only",
+      "rating": 800,
+      "tags": [
+        "brute force",
+        "greedy",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "N",
+      "name": "Convex Frogs",
+      "rating": 2300,
+      "tags": [
+        "geometry"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "M",
+      "name": "Cable Car Survey",
+      "rating": 2500,
+      "tags": [
+        "data structures",
+        "geometry",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "L",
+      "name": "Packing Hats",
+      "rating": 1600,
+      "tags": [
+        "data structures",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "K",
+      "name": "Lily Pads",
+      "rating": 2000,
+      "tags": [
+        "graphs",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "J",
+      "name": "Ranking LLMs",
+      "rating": 1500,
+      "tags": [
+        "binary search",
+        "brute force",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "I",
+      "name": "The Hole Story",
+      "rating": 1700,
+      "tags": [
+        "geometry",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "H",
+      "name": "Harry Doing Pottery",
+      "rating": 2700,
+      "tags": [
+        "data structures"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "G",
+      "name": "Christmas Tree Decoration",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "graphs",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "F",
+      "name": "Connect the Dots",
+      "rating": 2600,
+      "tags": [
+        "2-sat",
+        "geometry"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "E",
+      "name": "Good Order",
+      "rating": 1000,
+      "tags": []
+    },
+    {
+      "contestId": 2299,
+      "index": "D",
+      "name": "Night Tours",
+      "rating": 2400,
+      "tags": []
+    },
+    {
+      "contestId": 2299,
+      "index": "C",
+      "name": "Railway Modernization",
+      "rating": 2000,
+      "tags": [
+        "dp",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "B",
+      "name": "Bead Necklaces",
+      "rating": 1800,
+      "tags": [
+        "constructive algorithms",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2299,
+      "index": "A",
+      "name": "Messy Candles",
+      "rating": 1400,
+      "tags": [
+        "data structures"
+      ]
+    },
+    {
+      "contestId": 2297,
+      "index": "F",
+      "name": "Left Right, Right Left...",
+      "rating": 2600,
+      "tags": [
+        "data structures",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2297,
+      "index": "E",
+      "name": "Array Generator",
+      "rating": 2400,
+      "tags": [
+        "dfs and similar",
+        "dsu",
+        "graphs",
+        "hashing",
+        "implementation",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2297,
+      "index": "D2",
+      "name": "Add and Protect (hard version)",
+      "rating": 1900,
+      "tags": [
+        "chinese remainder theorem",
+        "constructive algorithms",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2297,
+      "index": "D1",
+      "name": "Add and Protect (easy version)",
+      "rating": 1600,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2297,
+      "index": "C",
+      "name": "MEX and XOR",
+      "rating": 1200,
+      "tags": [
+        "bitmasks",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2297,
+      "index": "B",
+      "name": "Cut by GCD",
+      "rating": 1100,
+      "tags": [
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2297,
+      "index": "A",
+      "name": "Insert a Number",
+      "rating": 800,
+      "tags": [
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "M",
+      "name": "Matching Skies",
+      "rating": 2000,
+      "tags": [
+        "constructive algorithms",
+        "graph matchings"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "L",
+      "name": "Library of Infinity",
+      "rating": 3100,
+      "tags": []
+    },
+    {
+      "contestId": 2296,
+      "index": "K",
+      "name": "Kirino's Patrol",
+      "rating": 3100,
+      "tags": [
+        "data structures",
+        "dp",
+        "geometry"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "J",
+      "name": "Janus's Lock",
+      "rating": 3100,
+      "tags": [
+        "bitmasks",
+        "dp",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "I",
+      "name": "Ice Skating",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "dp",
+        "implementation",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "H",
+      "name": "Hannibal's Hammocks",
+      "rating": 2200,
+      "tags": [
+        "geometry",
+        "implementation"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "G",
+      "name": "Garland Giveaway",
+      "rating": 1900,
+      "tags": [
+        "data structures",
+        "dfs and similar",
+        "graphs",
+        "greedy",
+        "math",
+        "number theory",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "F",
+      "name": "Final Answer",
+      "rating": 1500,
+      "tags": [
+        "games",
+        "math",
+        "probabilities"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "E",
+      "name": "Enchanted Typewriter",
+      "rating": 1300,
+      "tags": [
+        "strings"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "D",
+      "name": "DevOps Best Practices 2",
+      "rating": 1000,
+      "tags": [
+        "data structures"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "C",
+      "name": "Cactus Oracle",
+      "rating": 3000,
+      "tags": [
+        "interactive",
+        "trees"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "B",
+      "name": "Broken Log",
+      "rating": 2300,
+      "tags": [
+        "binary search",
+        "brute force",
+        "dfs and similar",
+        "graphs",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2296,
+      "index": "A",
+      "name": "Arcade Lights",
+      "rating": 1800,
+      "tags": [
+        "bitmasks",
+        "greedy",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "G",
+      "name": "Shortest Statement Ever",
+      "rating": 2100,
+      "tags": [
+        "combinatorics",
+        "math",
+        "number theory"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "F",
+      "name": "Monkey Jumps",
+      "rating": 1800,
+      "tags": [
+        "binary search",
+        "brute force",
+        "dfs and similar",
+        "graphs",
+        "implementation",
+        "shortest paths",
+        "two pointers"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "E",
+      "name": "Division Path",
+      "rating": 1300,
+      "tags": [
+        "dp",
+        "graphs"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "D",
+      "name": "Big Jumps",
+      "rating": 1100,
+      "tags": [
+        "bitmasks",
+        "constructive algorithms"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "C",
+      "name": "Tedious Problem",
+      "rating": 900,
+      "tags": [
+        "dp",
+        "greedy"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "B",
+      "name": "Banana Boxes",
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2295,
+      "index": "A",
+      "name": "Keys and Lockers",
+      "rating": 800,
+      "tags": [
+        "implementation",
+        "math"
+      ]
+    },
     {
       "contestId": 2294,
       "index": "F",
