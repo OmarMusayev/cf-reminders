@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T17:55:38.559869+00:00",
+  "fetched_at": "2026-12-29T23:29:20.409433+00:00",
   "problems": [
     {
       "contestId": 2305,
@@ -290,6 +290,102 @@
         "binary search",
         "greedy",
         "strings"
+      ]
+    },
+    {
+      "contestId": 2301,
+      "index": "I",
+      "name": "Circular Team Trades",
+      "rating": 2300,
+      "tags": [
+        "binary search"
+      ]
+    },
+    {
+      "contestId": 2301,
+      "index": "H",
+      "name": "Eating Contest II",
+      "rating": 2700,
+      "tags": [
+        "data structures",
+        "dp"
+      ]
+    },
+    {
+      "contestId": 2301,
+      "index": "G",
+      "name": "GCD Sorting",
+      "rating": 2400,
+      "tags": [
+        "data structures",
+        "graphs",
+        "math",
+        "number theory",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2301,
+      "index": "F",
+      "name": "Prefix Pandemonium",
+      "rating": 2200,
+      "tags": [
+        "combinatorics",
+        "dp",
+        "math"
+      ]
+    },
+    {
+      "contestId": 2301,
+      "index": "E",
+      "name": "Mooclear War",
+      "rating": 1600,
+      "tags": [
+        "graphs",
+        "shortest paths"
+      ]
+    },
+    {
+      "contestId": 2301,
+      "index": "D",
+      "name": "Blackboards",
+      "rating": 1200,
+      "tags": [
+        "brute force",
+        "math",
+        "sortings"
+      ]
+    },
+    {
+      "contestId": 2301,
+      "index": "C",
+      "name": "Learning Bitwise Operations",
+      "rating": 1300,
+      "tags": [
+        "binary search",
+        "bitmasks",
+        "divide and conquer"
+      ]
+    },
+    {
+      "contestId": 2301,
+      "index": "B",
+      "name": "Eating Contest",
+      "rating": 800,
+      "tags": [
+        "games"
+      ]
+    },
+    {
+      "contestId": 2301,
+      "index": "A",
+      "name": "Deletion Game",
+      "rating": 800,
+      "tags": [
+        "2-sat",
+        "brute force",
+        "greedy",
+        "sortings"
       ]
     },
     {
