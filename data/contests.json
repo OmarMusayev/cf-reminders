@@ -1,13 +1,16 @@
 {
-  "fetched_at": "2026-12-30T06:07:26.797107+00:00",
+  "fetched_at": "2026-12-30T14:08:45.544234+00:00",
   "upcoming": [
     {
+      "authorHandles": [
+        "BledDest"
+      ],
       "durationSeconds": 7200,
       "frozen": false,
       "id": 2308,
       "name": "Educational Codeforces Round 198 (Rated for Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -1153710,
+      "relativeTimeSeconds": -1124786,
       "startTimeSeconds": 1799764500,
       "type": "ICPC"
     },
@@ -17,17 +20,20 @@
       "id": 2307,
       "name": "Codeforces Round 1145 (Div. 2)",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -721710,
+      "relativeTimeSeconds": -692786,
       "startTimeSeconds": 1799332500,
       "type": "CF"
     },
     {
+      "authorHandles": [
+        "lunarlity"
+      ],
       "durationSeconds": 10800,
       "frozen": false,
       "id": 2306,
       "name": "Hello 2027",
       "phase": "BEFORE",
-      "relativeTimeSeconds": -548910,
+      "relativeTimeSeconds": -519986,
       "startTimeSeconds": 1799159700,
       "type": "CF"
     }

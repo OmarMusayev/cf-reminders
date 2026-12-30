@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T06:07:26.797107+00:00",
+  "fetched_at": "2026-12-30T14:08:45.544234+00:00",
   "problems": [
     {
       "contestId": 2305,
@@ -308,7 +308,8 @@
       "rating": 2700,
       "tags": [
         "data structures",
-        "dp"
+        "dp",
+        "greedy"
       ]
     },
     {
@@ -384,7 +385,6 @@
       "name": "Deletion Game",
       "rating": 800,
       "tags": [
-        "2-sat",
         "brute force",
         "greedy",
         "sortings"
