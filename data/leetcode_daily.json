@@ -1,15 +1,12 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "difficulty": "Easy",
-  "fetched_at": "2026-12-30T20:44:28.816420+00:00",
-  "id": "2053",
-  "slug": "kth-distinct-string-in-an-array",
+  "fetched_at": "2026-12-31T02:34:35.439177+00:00",
+  "id": "1791",
+  "slug": "find-center-of-star-graph",
   "tags": [
-    "Array",
-    "Hash Table",
-    "String",
-    "Counting"
+    "Graph Theory"
   ],
-  "title": "Kth Distinct String in an Array",
-  "url": "https://leetcode.com/problems/kth-distinct-string-in-an-array/"
+  "title": "Find Center of Star Graph",
+  "url": "https://leetcode.com/problems/find-center-of-star-graph/"
 }
